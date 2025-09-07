@@ -1,7 +1,7 @@
 Course Recommendation System
 This project implements a machine learning-based course recommendation system that suggests educational courses based on a student's age, academic stream, and interest level.
 
-Features
+Features:-
 Data Generation: Creates a synthetic dataset of 1000 students with attributes including age, academic stream, and interest level
 
 Data Preprocessing: Handles missing values and encodes categorical features
